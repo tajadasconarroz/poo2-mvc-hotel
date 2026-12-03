@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.DS_Store
+caso_05/*.txt
