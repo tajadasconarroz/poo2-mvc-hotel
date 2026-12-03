@@ -1,0 +1,52 @@
+/* ===== Estilo general de la aplicación ===== */
+QMainWindow { background: #F4F6FB; }
+QWidget     { font-family: "Segoe UI", Arial; font-size: 10pt; color: #1F2433; }
+
+/* Títulos */
+QLabel#label         { font-size: 18pt; font-weight: bold; color: #1E2A78; }
+QLabel#lbl_subtitulo { font-size: 10pt; color: #5A6178; }
+
+/* Tarjeta blanca que agrupa el formulario */
+QFrame#tarjeta { background: #FFFFFF; border: 1px solid #DDE2EE; border-radius: 12px; }
+QFrame#tarjeta QLabel { font-weight: 600; color: #39405A; }
+
+/* Cajas de texto */
+QLineEdit {
+    background: #FFFFFF; border: 1px solid #C9CFDD; border-radius: 6px;
+    padding: 7px 10px; selection-background-color: #3B4CB0;
+}
+QLineEdit:focus { border: 2px solid #3B4CB0; }
+QLineEdit[error="true"] { border: 2px solid #C0392B; background: #FDF1F0; }
+
+/* Botones */
+QPushButton {
+    min-width: 110px; padding: 8px 18px; border-radius: 6px;
+    font-weight: 600; border: 1px solid #C9CFDD; background: #FFFFFF; color: #39405A;
+}
+QPushButton:hover   { background: #EEF1F8; }
+QPushButton:pressed { background: #DDE2EE; }
+
+/* Botón principal (Guardar) */
+QPushButton#pushButton_2 { background: #3B4CB0; color: #FFFFFF; border: none; }
+QPushButton#pushButton_2:hover   { background: #2F3E96; }
+QPushButton#pushButton_2:pressed { background: #26327A; }
+
+/* Barra de estado */
+QStatusBar { background: #E9EDF6; color: #5A6178; }
+
+/* Tabla de registros */
+QLabel#lbl_tabla { font-size: 11pt; font-weight: bold; color: #1E2A78; }
+QTableWidget {
+    background: #FFFFFF; border: 1px solid #DDE2EE; border-radius: 8px;
+    gridline-color: #EEF1F8; alternate-background-color: #F7F9FD;
+    selection-background-color: #DCE3FA; selection-color: #1F2433;
+}
+QHeaderView::section {
+    background: #1E2A78; color: #FFFFFF; font-weight: 600;
+    padding: 6px; border: none;
+}
+
+/* Botón de eliminar: borde rojo, se rellena al pasar el mouse */
+QPushButton#btn_eliminar { color: #B03A2E; border: 1px solid #E3B4AE; background: #FFFFFF; }
+QPushButton#btn_eliminar:hover    { background: #C0392B; color: #FFFFFF; border: none; }
+QPushButton#btn_eliminar:disabled { color: #B9BECB; border: 1px solid #E1E4EC; background: #F4F6FB; }
